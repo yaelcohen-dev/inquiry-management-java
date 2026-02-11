@@ -1,38 +1,28 @@
-# Inquiry Management - Java (Client & Server)
+Inquiry Management System (Java)
+A comprehensive Client-Server application implemented in Java, demonstrating network programming, multi-threaded processing, and system architecture.
 
-This project consists of two separate repositories hosted on Bitbucket:
+Description
+This project simulates a robust client-server system designed to manage and process user inquiries. The server handles data management and inquiry status, while the client interface allows for real-time interaction and tracking.
 
-- Server repository:  
-[Inquiry Management Server Repository](https://bitbucket.org/training_racheli_shtrochlitz/inquirymanagement_rs/src/master/)
+Technical Features
+Socket-based Communication: Implementation of TCP/IP Sockets for reliable data exchange.
+Inquiry Management: Full cycle of sending, processing, and following up on inquiries.
+Server-side Processing: Dedicated logic for handling multiple concurrent data requests.
+Data Integrity: Utilization of Object Serialization for efficient transmission of data structures.
 
-- Client repository:  
-[Inquiry Management Client Repository](https://bitbucket.org/training_racheli_shtrochlitz/client_side_project/src/master/)
+Technologies Used
+Language: Java (SE)
+Networking: Sockets (TCP/IP)
+Data Handling: Object Serialization
 
-Each repository contains the code and instructions for its respective part.
+Project Structure
+The repository is organized into two main components:
+/server: Server-side logic, socket listener, and inquiry processing.
+/client: Client interface and communication bridge.
 
----
+Installation and Execution
+Clone the repository: git clone https://github.com/yaelcohen-dev/inquiry-management-java.git
+Run the Server: Navigate to the server directory and execute the main Server class to begin listening for client connections.
+Run the Client: Navigate to the client directory and execute the Client class to interact with the system.
 
-## Description
-
-This project simulates a client-server system where the server handles inquiry data and the client interacts with it.  
-Built with Java using sockets for communication.
-
-## Features
-
-- Send inquiries and follow them
-- Server-side inquiry processing
-- Socket-based communication between client and server
-
-## Technologies
-
-- Java (SE)
-- Sockets (TCP/IP)
-- Object Serialization
-
-## Running the Project
-
-Please refer to the README files in each Bitbucket repository for detailed build and run instructions.
-
-- Server: See [inquirymanagement_rs README](https://bitbucket.org/training_racheli_shtrochlitz/inquirymanagement_rs/src/master/README.md)  
-- Client: See [client_side_project README](https://bitbucket.org/training_racheli_shtrochlitz/client_side_project/src/master/README.md)
-
+Developed as part of Software Engineering studies. This project was originally managed via Bitbucket (Server and Client repositories); the full development history is maintained in the original source.
